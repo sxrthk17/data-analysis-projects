@@ -7,4 +7,4 @@ I love finding hidden patterns and things that other people ignore.
 please do mail me sharing your review and any feedback about the projects added in this repo. 
 
 thank you 😊
-sleeping now rcy
+sleeping now bye
